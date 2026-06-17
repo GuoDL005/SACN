@@ -11,7 +11,6 @@ The complete code will be released after the journal accepts the article.
 ```text
 SCAN/
 ├── SCAN.py
-├──SCAN.yaml
 ├── DroneVehicle_dual.yaml
 ├── LLVIP_dual.yaml
 ├── M3FD_Split.yaml
